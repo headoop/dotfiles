@@ -133,6 +133,13 @@ zle -N my-backward-delete-whole-word
 # bind this new widget to `ctrl+alt+w`
 bindkey "^[^w" my-backward-delete-whole-word
 
+# copy current command to clipboard with Ctrl + c
+copy-command() {
+  echo -n $BUFFER | wl-copy
+}
+zle -N copy-command
+bindkey "^xc" copy-command
+
 # open buffer line in editor with Ctrl + X Ctrl + E
 autoload -Uz edit-command-line
 zle -N edit-command-line
@@ -227,6 +234,7 @@ alias -g L="| less"
 alias -g G="| grep"
 alias -g M="| more"
 alias -g NE="2>/dev/null"
+alias -g C="| wl-copy"
 
 # suffix aliases
 alias -s md="bat"
