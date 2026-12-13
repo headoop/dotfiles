@@ -616,7 +616,7 @@ binds {
     Mod+Shift+N hotkey-overlay-title="show notepad" { spawn "dms" "ipc" "call" "notepad" "toggle"; }
     Mod+Y hotkey-overlay-title="DMS wallpaper" { spawn "dms" "ipc" "call" "dankdash" "wallpaper"; }
 
-    Mod+Ctrl+comma hotkey-overlay-title="open DMS confg" { spawn "dms" "ipc" "call" "settings" "toggle"; }
+    Mod+Shift+comma hotkey-overlay-title="open DMS confg" { spawn "dms" "ipc" "call" "settings" "toggle"; }
 
     // open Joplin
     // Mod+XF86HomePage hotkey-overlay-title="Run Joplin" { spawn "joplin-desktop"; }
