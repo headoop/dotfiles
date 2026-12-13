@@ -80,7 +80,7 @@ autocmd({ "BufRead" }, {
 augroup("GeneralSettings", { clear = true })
 autocmd("BufWritePre", {
   group = "GeneralSettings",
-  pattern = "",
+  pattern = "*",
   command = ":%s/\\s\\+$//e",
 })
 
