@@ -842,7 +842,7 @@ binds {
 
     // Finer width adjustments.
     // This command can also:
-    // * set width in pixels: "1000"
+    // * set width in pixels: "1Shift"
     // * adjust width in pixels: "-5" or "+5"
     // * set width as a percentage of screen width: "25%"
     // * adjust width as a percentage of screen width: "-10%" or "+10%"
