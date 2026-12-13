@@ -602,7 +602,8 @@ binds {
     //Alt+Ctrl+L hotkey-overlay-title="Switch audio sinks" { spawn "~/.local/bin/cycle-sink-move-all.sh"; }
     Alt+Ctrl+L hotkey-overlay-title="Switch audio sinks" { spawn "dms" "ipc" "call" "audio" "cycleoutput"; }
 
-    Mod+E hotkey-overlay-title="File Manager" { spawn "nautilus"; }
+    // Mod+E hotkey-overlay-title="File Manager" { spawn "nautilus"; }
+    Mod+E hotkey-overlay-title="File Manager" { spawn "dfiles"; }
     Mod+Ctrl+E hotkey-overlay-title="Thunar (floating" { spawn "thunar" "--name=dot.float.thunar"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
