@@ -5,7 +5,8 @@ sort_dir_first = true
 sort_translit = true
 # linemode = "size_and_mtime"
 [opener]
-my_feh = [{ run = 'feh "$@"', block = true }]
+# my_feh = [{ run = 'feh "$@"', block = true }]
+my_feh = [{ run = 'feh "%s"', block = true }]
 # decompression is built into yazi already
 # extract = [
 #   { run = 'ouch d -y "$@"', desc = "Extract here with ouch", for = "unix" },
