@@ -1,9 +1,15 @@
-set header_cache          = ~/.cache/mutt
 # from: https://wiki.archlinux.org/title/Mutt
-set message_cachedir      = ~/.cache/mutt
+set message_cachedir      = ~/.cache/neomutt
 
-# Optional: Löscht Cache-Einträge, die älter als X Tage sind
-set header_cache_pagesize = 7
+# Speicherort (Verzeichnis für eine Datei pro Ordner)
+set header_cache = "~/.cache/neomutt/hcache"
+
+# Empfohlenes schnelles Backend festlegen
+set header_cache_backend = "lmdb"
+
+# Optional: Kompression aktivieren (spart Speicherplatz und beschleunigt große Postfächer)
+set header_cache_compress_method = "zstd"
+set header_cache_compress_level = 3
 #
 set imap_keepalive        = 300
 set mail_check            = 120
