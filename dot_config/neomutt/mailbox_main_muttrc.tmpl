@@ -1,10 +1,10 @@
 source ~/.config/neomutt/muttrc
 set from                  = {{ pass "mail-mailbox-main/email" }}
-set realname              = {{ pass "mail-mailbox-main/name" }}
+set realname              = "{{ pass "mail-mailbox-main/name" }}"
 set status_format         = "-%r-NeoMutt: %D [Msgs:%<M?%M/>%m%<n? New:%n>%<o? Old:%o>%<d? Del:%d>%<F? Flag:%F>%<t? Tag:%t>%<p? Post:%p>%<b? Inc:%b>%<l? %l>]---(%<T?%T/>%s/%S)-%>-(%P)---"
 set date_format           = "%a, %b %d, %Y at %I:%M:%S%p %Z"
 set imap_user             = {{ pass "mail-mailbox-main/email" }}
-set imap_pass             = "`pass show "mail-mailbox-main/password" }}`"
+set imap_pass             = "`pass show "mail-mailbox-main/password"`"
 set imap_check_subscribed
 unset imap_passive
 set folder                = imaps://{{ pass "mail-mailbox-main/email" }}@imap.mailbox.org
